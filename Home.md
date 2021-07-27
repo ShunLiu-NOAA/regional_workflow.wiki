@@ -13,3 +13,6 @@ Instruction for regional_workflow with spinup cycle
 10. edit config.sh.RRFS_dev1
 * MACHINE="hera"
 * ACCOUNT="fv3-cam"
+* EXPT_BASEDIR="/scratch2/NCEPDEV/fv3-cam/save/Shun.Liu/rrfs"
+* STMP="/scratch2/NCEPDEV/stmp3/Shun.Liu/stmp"  # Path to directory STMP that mostly contains input files.
+* PTMP="/scratch2/NCEPDEV/stmp3/Shun.Liu/ptmp"  # Path to directory STMP that mostly contains input files.
