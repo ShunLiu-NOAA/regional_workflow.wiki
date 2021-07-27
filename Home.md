@@ -11,5 +11,5 @@ Instruction for regional_workflow with spinup cycle
 8. executables in /scratch2/NCEPDEV/fv3-cam/save/Shun.Liu/rrfs/ufs-srweather-app/bin
 9. cd /scratch2/NCEPDEV/fv3-cam/save/Shun.Liu/rrfs/ufs-srweather-app/regional_workflow/ush
 10. edit config.sh.RRFS_dev1
-> MACHINE="hear"
-> ACCOUNT="fv3-cam"
+> > MACHINE="hear"
+> > ACCOUNT="fv3-cam"
