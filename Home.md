@@ -16,3 +16,6 @@ Instruction for regional_workflow with spinup cycle
 * EXPT_BASEDIR="/scratch2/NCEPDEV/fv3-cam/save/Shun.Liu/rrfs"
 * STMP="/scratch2/NCEPDEV/stmp3/Shun.Liu/stmp"  # Path to directory STMP that mostly contains input files.
 * PTMP="/scratch2/NCEPDEV/stmp3/Shun.Liu/ptmp"  # Path to directory STMP that mostly contains input files.
+**need to edit this further**
+11. source ../../env/wflow_hera.env
+12. 
